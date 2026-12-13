@@ -18,12 +18,7 @@ Informatics student focused on **Linux System Administration**, **Network Harden
 ### 📊 GitHub Analytics
 
 <!-- STREAK CARD (Sisi Kiri) -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rizkyannd&theme=nord&hide_border=true" alt="GitHub Streak" height="150" />
-
-<!-- STATS CARD ALTERNATIF (Sisi Kanan) -->
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=rizkyannd&show_icons=true&theme=nord&hide_border=true&count_private=true" alt="Rizky's GitHub Stats" height="150" />
-
-</div>
+<img src="https://streak-stats.demolab.com/?user=rizkyannd&theme=nord&hide_border=true" alt="GitHub Streak" height="150" />
 
 ---
 
@@ -35,6 +30,13 @@ Informatics student focused on **Linux System Administration**, **Network Harden
 - 🔒 **Security & Hardening:** Configured UFW firewall rules, SSH hardening, and user privilege control.
 - 🌐 **Web Proxy & Web Server:** Setup Nginx & Apache reverse proxies with dynamic routing.
 - ⚡ **Automation & Logs:** Created custom Bash scripts for automated log analysis and server backups.
+
+**[Small Office Infrastructure](https://github.com/rizkyannd/small-office-infrastructure)**
+*A segmented small-office network built end to end: OPNsense firewall, Active Directory, hardened Ubuntu app server with Docker and HTTPS, and automated backups with a tested restore.*
+
+- 🌐 **Network & Identity:** Two segments, DHCP relay, AD DS, DNS, NTFS-based access control.
+- 🔒 **Hardening:** Key-only SSH, UFW default deny, restrictive firewall rules verified in logs.
+- 💾 **Backup & Restore:** systemd timer, least-privilege service account, restore proven by test.
 
 `Networking` `Firewall (UFW)` `Nginx/Apache Reverse Proxy` `User & Permission Mgmt` `Monitoring` `Log Analysis` `Backup & Restore` `Bash Automation` `Systemd`
 
