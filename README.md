@@ -7,7 +7,7 @@
 
 ---
 
-### 👋 About Me
+<h3 align="center">👋 About Me</h3>
 
 Informatics student focused on **Linux System Administration**, **Network Hardening**, and building a path toward **Cloud Infrastructure**. I learn by building — hands-on labs, documented step-by-step, over certificates alone.
 
@@ -15,23 +15,25 @@ Informatics student focused on **Linux System Administration**, **Network Harden
 
 <div align="center">
 
-### 📊 GitHub Analytics
+<h3 align="center">📊 GitHub Analytics</h3>
 
-<!-- STREAK CARD (Sisi Kiri) -->
+<!-- STREAK CARD -->
 <img src="https://streak-stats.demolab.com/?user=rizkyannd&theme=nord&hide_border=true" alt="GitHub Streak" height="150" />
+
+</div>
 
 ---
 
-### 🚀 Featured Project
+<h3 align="center">🚀 Featured Project</h3>
 
-**[Ubuntu Server Sysadmin Roadmap](https://github.com/rizkyannd/ubuntu-server-sysadmin-roadmap )**
+**[Ubuntu Server Sysadmin Roadmap](https://github.com/rizkyannd/ubuntu-server-sysadmin-roadmap)**  
 *A 12-step, hands-on Ubuntu Server administration project — from clean install to production-style hardening — fully documented with troubleshooting logs and diagrams.*
 
 - 🔒 **Security & Hardening:** Configured UFW firewall rules, SSH hardening, and user privilege control.
 - 🌐 **Web Proxy & Web Server:** Setup Nginx & Apache reverse proxies with dynamic routing.
 - ⚡ **Automation & Logs:** Created custom Bash scripts for automated log analysis and server backups.
 
-**[Small Office Infrastructure](https://github.com/rizkyannd/small-office-infrastructure)**
+**[Small Office Infrastructure](https://github.com/rizkyannd/small-office-infrastructure)**  
 *A segmented small-office network built end to end: OPNsense firewall, Active Directory, hardened Ubuntu app server with Docker and HTTPS, and automated backups with a tested restore.*
 
 - 🌐 **Network & Identity:** Two segments, DHCP relay, AD DS, DNS, NTFS-based access control.
@@ -42,7 +44,7 @@ Informatics student focused on **Linux System Administration**, **Network Harden
 
 ---
 
-<h2 align="center">🧑🏻‍💻 Currently Learning</h2>
+<h3 align="center">🧑🏻‍💻 Currently Learning</h3>
 
 - Windows Server & Active Directory fundamentals
 - Monitoring tools at production scale (Zabbix / Prometheus + Grafana)
@@ -51,7 +53,9 @@ Informatics student focused on **Linux System Administration**, **Network Harden
 
 ---
 
-<h2 align="center">🛠️ Core Tools</h2>
+<div align="center">
+
+<h3 align="center">🛠️ Core Tools</h3>
 
 **Operating Systems & Virtualization**
 
@@ -75,9 +79,7 @@ Informatics student focused on **Linux System Administration**, **Network Harden
 
 ---
 
-<div align="center">
-
-### 📫 Let's Connect
+<h3 align="center">📫 Let's Connect</h3>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizky-ananda-b1bb07342/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=rizkyanndaaa@gmail.com)
